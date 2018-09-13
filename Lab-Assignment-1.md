@@ -29,6 +29,45 @@ Thus, the above-mentioned technologies used in the development of the e-commerce
 ![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/scripts.JPG)
 
 ![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/googleapi.JPG)
+
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/loginpage.JPG)
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/signon_function.JPG)
+
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/registration_function.JPG)
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/RegistrationPagefinal.JPG)
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/registrationhtml_registartionfunction.JPG)
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/Categories.JPG)
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/singleproduct.JPG)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # v.Discussion
 
 
