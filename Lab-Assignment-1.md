@@ -30,7 +30,7 @@ Thus, the above-mentioned technologies used in the development of the e-commerce
 
 
 ![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/4.JPG)
-![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/Deal of the week.JPG)
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/Deal%20of%20the%20week.JPG)
 
 ![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/scripts.JPG)
 
