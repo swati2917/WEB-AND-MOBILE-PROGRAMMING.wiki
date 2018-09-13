@@ -75,9 +75,22 @@ Thus, the above-mentioned technologies used in the development of the e-commerce
 
 
 # v.Discussion and Conclusion
-The E-commerce web application is made responsive using bootstrap 
+The E-commerce web application is made responsive using bootstrap.
+
+
+
+
 Login using a google account, google API is used. 
+
+
+
+
 This application lets the user shop online, register as a new user or shop as a guest user.
+
+
+
+
+
 Displays the order details with pricing as well as the product details.
 
 
