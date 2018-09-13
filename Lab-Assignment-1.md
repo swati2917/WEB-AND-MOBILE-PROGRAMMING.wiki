@@ -8,15 +8,19 @@ PUJITA MULLAPUDI
 # i. Introduction
 
 ## Application:
- Create a web application E-commerce ### MyWebsite with features
-# ii. Objectives
+ Create a web application E-commerce that is multi-page responsive with various features
 
+# ii. Objectives
+To create an application using basic fundamentals of web design, responsive web design, and javascript
 
 # iii.Approaches/Methods
-
+Started off by creating an HTML file where the basic structure of the web application was coded, added CSS for styling and javascript and some of jquery for the login and registration pages
+Thus, the above-mentioned technologies used in the development of the e-commerce web application.
 
 # iv.Workflow
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/1.JPG)
 
+![](https://github.com/swati2917/WEB-AND-MOBILE-PROGRAMMING/blob/master/Lab%201/documentation/3.JPG)
 
 # v.Discussion
 
